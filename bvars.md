@@ -4,4 +4,4 @@ Though you're free to specify any bvars of your own. I suggest you prefix them w
 
 There are a few bvars that will affect the battle itself. These are in the format _VARNAME_
 
-* _BLOCK_DEATH_ - Prevents players from dying.
+* _BLOCK_DEATH_ - Doesn't end a battle if an entire team wipes.
