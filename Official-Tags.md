@@ -48,6 +48,7 @@ Here are tags that are official.
 * s_horn
 * s_tentacles
 * s_demon
+* s_wings
 
 ### Effects. There are probably more in use, but these are some generic ones.
 
