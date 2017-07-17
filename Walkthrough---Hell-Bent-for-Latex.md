@@ -55,3 +55,13 @@
 * Use Demonic Strike 3 times to kill him. This will cause the queen to surrender!
 
 ## Satinan
+
+* Bring Purify
+* Bring a mitigating ability, like Taunt or Shadow Strike
+* Purify shackles
+* Mitigate when Satinan charges Decimate.
+* Save some offensive abilities for Volatile Imp. Kill it as soon as it spawns.
+* Keep in mind Demonic Shackles might cause you to not have taunt when you need it if you have Demonic Shackles on you.
+* During the second phase, this is more important as Decimate will instantly kill you unless mitigated.
+* During the third phase, you'll have 5 HP and don't generate gems. Just let him kill you and you'll move into the 4th phase.
+* During the 4th phase you'll have 3 rock abilities. Make sure you always have at least 2 gems of each color. Satinan will play an ability on you. Hover your cursor over the effect to see which ability counters it. Play that ability to prevent yourself from dying. Keep doing it until Satinan Dies!
