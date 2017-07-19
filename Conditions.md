@@ -25,9 +25,9 @@ A while into development, I added the capability to make conditions inverse. Whi
 | TEAM_PLAYERS_LESS | (int)n=4, (int)team = attacker_team | Validates if the team has less than n players |
 | EFFECT | [(str)id1...] or (str)id, (int)min_ticks = 0, (int)min_turns_left = 0 | Player has an effect by id. min_ticks is minimum amount of turns the effect has been applied for. 0 when applied immediately, 1 upon player turn start |
 | NO_GRAPPLE | void | Neither attacker or target are involved in a grapple |
-| TEAM | (arr)teams || (int)team | Victim team has to be within one of these |
-| TOTAL_TURNS_GREATER | (int)turns || (str)math | Total turn number this game has to be greater than this |
+| TEAM | (arr)teams OR (int)team | Victim team has to be within one of these |
+| TOTAL_TURNS_GREATER | (int)turns OR (str)math | Total turn number this game has to be greater than this |
 | ABILITY_RANGED | void | Ability used has to be ranged |
 | CHARACTER_ID | (str)id1, (str)id2... | Limit by character ID. Useful for bosses. |
-| CHARGING | (str)spellID || (arr)spellIDs | Victim is charging any of these abilities |
+| CHARGING | (str)spellID OR (arr)spellIDs | Victim is charging any of these abilities |
 | MATH | (str)expression | Evaluates an expression. Variables used in math depends on where the expression is put. bvars are always included |
