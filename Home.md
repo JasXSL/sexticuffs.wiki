@@ -20,4 +20,8 @@ Which might be translated into:
 
 `Jasdac smacks Jackson's ramp through his latex outfit!`
 
-[A list of all RP tags can be found here.](https://github.com/JasXSL/sexticuffs/wiki/RP-Tags)
+* [A list of all RP tags can be found here.](https://github.com/JasXSL/sexticuffs/wiki/RP-Tags)
+
+You don't have to write "one size fits all" texts. You can limit texts by using conditions. Conditions can be combined.
+
+* [The conditions list can be found here.](https://github.com/JasXSL/sexticuffs/wiki/Conditions)
