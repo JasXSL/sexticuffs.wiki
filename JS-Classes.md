@@ -13,8 +13,8 @@ These are javascript classes (obivously on the global scope)
 | Ability | data, parent | Asset | An ability that can be used in a battle. Parent is the character that has this ability. |
 | Effect | data | Asset | An effect. Can be instant or placed on a player. Contains EffectData. |
 | EffectData | data, parent | Asset | Parent is the effect this EffectData resides in. Contains triggers and effect data that should be run when triggers are hit, or passively if no triggers exist. |
-| Condition | data | Asset | Used everywhere to limit things such as texts, ability use, effect triggers etc by various types. |
-| Text | data | Asset | A text entry that can be output during a battle. |
+| [Condition](https://github.com/JasXSL/sexticuffs/wiki/Condition) | data | Asset | Used everywhere to limit things such as texts, ability use, effect triggers etc by various types. |
+| [Text](https://github.com/JasXSL/sexticuffs/wiki/Text) | data | Asset | A text entry that can be output during a battle. |
 | Race | data | Asset | The species of a character. |
 | Challenge | data | Asset | A challenge. |
 | ChallengeWing | data | Asset | Contains a set of bosses and a reward. May be deprecated in the future. |
