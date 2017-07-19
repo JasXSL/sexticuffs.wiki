@@ -19,6 +19,7 @@ AIT are AI-Text Tags that are used in picking NPC chat texts. They give a gist o
 
 
 | Tag | Description |
+| --- | --- |
 | aBreasts |  |
 | aButt | |
 | aBody | |
