@@ -3,6 +3,7 @@ Text is an ES6 class which contains an ability or punishment text and some data 
 Text contains the following params:
 
 | Name | Type | Explanation |
+| --- | --- | --- |
 | ait | Array | An array of Text.AIT tags. Used for AI chat. See the bottom of the page for a full list. |
 | conditions | Array | An array of Condition objects, that decide when this text can show up or not. |
 | text | str | The actual text |
