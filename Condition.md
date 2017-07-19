@@ -28,7 +28,7 @@ Conditions are prefixed with Condition.
 | EFFECT | EFFECT | [(str)id1...] OR (str)id, (int)min_ticks = 0, (int)min_turns_left = 0 | Player has an effect. min_ticks is minimum amount of turns the effect has been applied for. 0 when applied immediately, 1 upon player turn start |
 | NO_GRAPPLE | NO_GRAPPLE | void | Neither attacker or target are involved in a grapple |
 | TEAM | TEAM | (arr)teams OR (int)team | Team has to be this |
-| TOTAL_TURNS_GREATER | TTG | (int)turns OR (str)math - Total turns this game has to be greater than this |
+| TOTAL_TURNS_GREATER | TTG | (int)turns OR (str)math | Total turns this game has to be greater than this |
 | ABILITY_RANGED | RANGED | void | Ability has to be ranged |
 | CHARACTER_ID | CID | (str)id1, (str)id2... | Limit by character ID |
 | CHARGING | CHARGING | (str)spellID OR (arr)spellIDs | Is charging any of these |
