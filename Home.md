@@ -31,3 +31,4 @@ For more in depth information, see the [Text class](https://github.com/JasXSL/se
 ## Writing best practices
 
 * Unless you're writing for a specific boss. Avoid involving chats or expressions, as this assumes a character's personality. For an instance, one player might enjoy a specific action, whereas another player will be reluctant. If you're writing for a specific character or boss, you can write in emotions and chat for that character.
+* For punishments, your text has to fit into one of the three options of Dominant, Submissive or Sadistic.
