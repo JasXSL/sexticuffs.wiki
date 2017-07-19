@@ -20,4 +20,4 @@ Which might be translated into:
 
 `Jasdac smacks Jackson's ramp through his latex outfit!`
 
-[A list of all RP tags can be found here.](RP Tags)
+[A list of all RP tags can be found here.](https://github.com/JasXSL/sexticuffs/wiki/RP-Tags)
