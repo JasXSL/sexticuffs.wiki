@@ -2,19 +2,22 @@ Welcome to the sexticuffs wiki!
 
 For now, I'll put some stuff on how to submit texts. Keyphrases that can be used:
 
-Replace x with A for attacker or T for target
+## Sexticuffs writing for dummies:
 
- * :xNAME: - Name
- * :xRACE: - Species
- * :xBREASTS: - Breasts, based on breast setting. If no breasts, returns a synonym for breasts.
- * :BUTT: - Synonym for butt
- * :xPENIS: - Penis, based on settings. If not present, returns the same as :CROTCH:
- * :xVAG: - Vagina, based on settings. If not present, returns the same as :CROTCH:
- * :xCROTCHEX: - Vagina, penis, or crotch based on the setting
- * :CROTCH: - Crotch, groin, etc
- * :xBTAG: - Random body part based on the character's bodytags
- * :xHE: - he/she / Custom pronoun
- * :xHIM: - him/her / Custom pronoun
- * :xHIS: - his/her / Custom pronoun
- * :ABIL: - Ability name
- * :xCLOTHES: - Clothing name or "clothes" if not set
+All texts in Sexticuffs are written in [simple present tense](http://www.ef.com/english-resources/english-grammar/simple-present-tense/) and in third person. This means there's no "you" or "I" in these texts. Texts are instigated by :ATTACKER: and targeted at :VICTIM:. This means a text that looks like:
+
+`:ATTACKER: spanks :VICTIM:!`
+
+Might be translated in the game to:
+
+`Jasdac spanks Jackson!`
+
+Texts can also use a range of various RP tags. For an example:
+
+` :ATTACKER: smacks :TARGET:'s :TBUTT: through :THIS: :TCLOTHES:! `
+
+Which might be translated into:
+
+`Jasdac smacks Jackson's ramp through his latex outfit!`
+
+[A list of all RP tags can be found here.](RP Tags)
