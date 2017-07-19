@@ -18,10 +18,12 @@ Texts can also use a range of various RP tags. For an example:
 
 Which might be translated into:
 
-`Jasdac smacks Jackson's ramp through his latex outfit!`
+`Jasdac smacks Jackson's rump through his latex outfit!`
 
 * [A list of all RP tags can be found here.](https://github.com/JasXSL/sexticuffs/wiki/RP-Tags)
 
 You don't have to write "one size fits all" texts. You can limit texts by using conditions. Conditions can be combined.
 
 * [The conditions list can be found here.](https://github.com/JasXSL/sexticuffs/wiki/Conditions)
+
+For more in depth information, see the Text class.
