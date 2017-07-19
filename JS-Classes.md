@@ -10,8 +10,14 @@ These are javascript classes (obivously on the global scope)
 | Asset | Variable | - | Base class for most asset types. Adding features such as UUID generation, clone, get, search, insert |
 | Character | data | Asset | A character, including NPCs and PCs. It should be noted that Game.player is not the same as the character used in battles, to prevent battles and DMs from permanently affecting your save data. |
 | Armor | data | Asset | Armor worn by a character. |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
+| Ability | data, parent | Asset | An ability that can be used in a battle. Parent is the character that has this ability. |
+| Effect | data | Asset | An effect. Can be instant or placed on a player. Contains EffectData. |
+| EffectData | data, parent | Asset | Parent is the effect this EffectData resides in. Contains triggers and effect data that should be run when triggers are hit, or passively if no triggers exist. |
+| Condition | data | Asset | Used everywhere to limit things such as texts, ability use, effect triggers etc by various types. |
+| Text | data | Asset | A text entry that can be output during a battle. |
+| Race | data | Asset | The species of a character. |
+| Challenge | data | Asset | A challenge. |
+| ChallengeWing | data | Asset | Contains a set of bosses and a reward. May be deprecated in the future. |
+| ChallengeStage | data | Asset | Essentially a boss fight or encounter. |
+| ChallengeTalkingHead | data | Asset | One of those npc icon popups with texts. Such as the announcer. |
+| ChallengeReward | data | Asset | Contains information about what a wing reward should give the players. |
