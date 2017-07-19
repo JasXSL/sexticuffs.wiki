@@ -26,4 +26,8 @@ You don't have to write "one size fits all" texts. You can limit texts by using 
 
 * [The conditions list can be found here.](https://github.com/JasXSL/sexticuffs/wiki/Conditions)
 
-For more in depth information, see the Text class.
+For more in depth information, see the [Text class](https://github.com/JasXSL/sexticuffs/wiki/Text).
+
+## Writing best practices
+
+* Unless you're writing for a specific boss. Avoid involving chats or expressions, as this assumes a character's personality. For an instance, one player might enjoy a specific action, whereas another player will be reluctant. If you're writing for a specific character or boss, you can write in emotions and chat for that character.
